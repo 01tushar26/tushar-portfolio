@@ -63,24 +63,24 @@ export const DATA = {
         icon: Icons.linkedin,
         navbar: true,
       },
-      X: {
-        name: "X",
-        url: "https://x.com/tushartyagi2601",
-        icon: Icons.x,
-        navbar: true,
-      },
+      // X: {
+      //   name: "X",
+      //   url: "https://x.com/tushartyagi2601",
+      //   icon: Icons.x,
+      //   navbar: true,
+      // },
       Resume: {
         name: "Resume",
         url: "https://drive.google.com/file/d/1Qh1TWjVi6j_VcWvoxr8iCzIPiwL0tHE6/view?usp=sharing",
         icon: Icons.fileText,
         navbar: true,
       },
-      //   Blogs: {
-      //   name: "Blogs",
-      //   url: "https://medium.com/@tushartyagi2601",
-      //   icon: NotebookIcon,
-      //   navbar: true,
-      // },
+        Blogs: {
+        name: "Blogs",
+        url: "https://medium.com/@tushartyagi2601",
+        icon: NotebookIcon,
+        navbar: true,
+      },
       email: {
         name: "Send Email",
         url: "mailto:tushartyagi2601@gmail.com",
@@ -350,4 +350,16 @@ export const DATA = {
   },
   
 ] ,
+openSource: [
+  {
+    title: "Add RestClient watcher (resolves #660)",
+    project: "codecentric/chaos-monkey-spring-boot",
+    description:
+      "Resolved issue #660 by adding a RestClient watcher alongside the existing RestTemplate and WebClient watchers (+305 lines, 14 files). It includes a ClientHttpRequestInterceptor, a RestClient.Builder customizer, and a BeanPostProcessor that uses mutate() to cover already-built (immutable) clients.\n\nAdded the chaos.monkey.watcher.restClient property with runtime toggling via the actuator endpoint. Wrote integration tests (exception, latency, disabled watcher) and updated the docs and changelog, with no change to existing behavior.",
+    date: "2026",
+    href: "https://github.com/codecentric/chaos-monkey-spring-boot/pull/678",
+    status: "Merged",
+    tags: ["Java", "Spring Boot", "Actuator", "Chaos Engineering"],
+  },
+],
 } as const;

@@ -2,6 +2,7 @@ import { GitHubHeatmap } from "@/components/github-heatmap";
 import { HackathonCard } from "@/components/hackathon-card";
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
+import { OpenSourceCard } from "@/components/opensource-card";
 import { ProjectCard } from "@/components/project-card";
 import { ResumeCard } from "@/components/resume-card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -152,6 +153,8 @@ export default function Page() {
         </div>
       </section>
 
+      
+
       {/* <section id="hackathons">
         <div className="space-y-12 w-full py-12">
           <BlurFade delay={BLUR_FADE_DELAY * 13}>
@@ -193,6 +196,42 @@ export default function Page() {
       </section> */}
 
        
+<section id="opensource">
+  <div className="space-y-12 w-full py-12">
+    <BlurFade delay={BLUR_FADE_DELAY * 13}>
+      <div className="flex flex-col items-center justify-center space-y-4 text-center">
+        <div className="space-y-2">
+          <div className="inline-block rounded-lg bg-foreground text-background px-3 py-1 text-sm">
+            Open Source
+          </div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+            Giving back to the community
+          </h2>
+          <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+            Bug fixes, features, and docs I&apos;ve contributed to projects I use.
+          </p>
+        </div>
+      </div>
+    </BlurFade>
+    <BlurFade delay={BLUR_FADE_DELAY * 14}>
+      <ul className="mb-4 ml-4 divide-y divide-dashed border-l">
+        {DATA.openSource.map((item, id) => (
+          <BlurFade key={item.href} delay={BLUR_FADE_DELAY * 15 + id * 0.05}>
+            <OpenSourceCard
+              title={item.title}
+              project={item.project}
+              description={item.description}
+              date={item.date}
+              href={item.href}
+              status={item.status}
+              tags={item.tags}
+            />
+          </BlurFade>
+        ))}
+      </ul>
+    </BlurFade>
+  </div>
+</section>
 
  <section id="blogs">
         <div className="space-y-12 w-full py-12">
